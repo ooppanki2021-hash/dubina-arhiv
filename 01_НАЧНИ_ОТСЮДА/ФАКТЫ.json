@@ -44,7 +44,7 @@
     "tracker_actions": 193,
     "pub_steps": 22,
     "pub_actions": 171,
-    "manifest_files": 773,
+    "manifest_files": 774,
     "metrics_date": "2026-11-05",
     "in_search": 2,
     "visits": null,
@@ -584,7 +584,7 @@
     {
       "файл": "06_справочные/__pycache__/не_угадывать.cpython-313.pyc",
       "КБ": 33,
-      "примерно_токенов": 8377
+      "примерно_токенов": 8378
     },
     {
       "файл": "03-сайт/сайт_текущий/poroshok-dlya-tekstila/index.html",
