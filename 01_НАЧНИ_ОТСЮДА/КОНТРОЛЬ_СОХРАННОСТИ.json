@@ -1,27 +1,21 @@
 {
  "schema_version": 2,
  "date": "2026-11-30",
- "generated_at_utc": "2026-11-30T17:12:45+00:00",
- "base_commit": "ffb15c08480c6cda2c29363b3dbabfa21bb6fc1e",
+ "generated_at_utc": "2026-11-30T17:16:55+00:00",
+ "base_commit": "efffd71d571bda601947e8b661d1bdb3314f4df8",
  "repository": "https://github.com/ooppanki2021-hash/dubina-arhiv",
- "purpose": "Инвентарь архива и описание согласованной актуализации без удаления. Обычный коммит с сохранением родителя; видимость репозитория не меняется. Удаление заменённого варианта обложки MAX",
+ "purpose": "Инвентарь архива и описание согласованной актуализации без удаления. Обычный коммит с сохранением родителя; видимость репозитория не меняется. Исправить ошибочно приписанное условие и сравнить каналы геля",
  "counts": {
-  "files": 753,
-  "previous_baseline_files": 754,
-  "added_since_previous_baseline": 0,
+  "files": 754,
+  "previous_baseline_files": 753,
+  "added_since_previous_baseline": 1,
   "renamed": 13,
   "deleted": 0,
-  "removed_with_author_approval": 1,
+  "removed_with_author_approval": 0,
   "removed_with_author_approval_всего": 23
  },
  "deleted_files": [],
- "approved_removals": {
-  "причина": "Автор согласовала удаление старой обложки MAX v2; v3 сохраняется",
-  "файлов": 1,
-  "список": [
-   "03-сайт/max/oblozhka_1200x628_v2.png"
-  ]
- },
+ "approved_removals": {},
  "approved_removals_history": [
   {
    "дата": "2026-10-03",
@@ -180,8 +174,8 @@
   },
   {
    "path": "01_НАЧНИ_ОТСЮДА/КОНТРОЛЬ_СОХРАННОСТИ.json",
-   "bytes": 179198,
-   "sha256": "8b89eaebd560acb6bc212fbde73155e24a059161d6bb6fb464c92e9135770d5d"
+   "bytes": 179228,
+   "sha256": "8133b5267d4be7265c33e5c406b802d95e355ed4b76aff9628c1ccb6d51d2905"
   },
   {
    "path": "01_НАЧНИ_ОТСЮДА/НАПОМИНАНИЯ_автору.md",
@@ -195,18 +189,18 @@
   },
   {
    "path": "01_НАЧНИ_ОТСЮДА/ПРОЧТИ_ПЕРВЫМ.md",
-   "bytes": 44383,
-   "sha256": "812210e0b1a39f707a404719a17a1aab99eb62f93dd11e8ff8ead9eb5f71173b"
+   "bytes": 44384,
+   "sha256": "a6d51062cd3b77ee52e1eb15c6e878ab090c984a8feaca82889f7666c090ab38"
   },
   {
    "path": "01_НАЧНИ_ОТСЮДА/РОЛЬ_АССИСТЕНТА_И_АКТУАЛЬНЫЙ_КУРС.md",
-   "bytes": 7797,
-   "sha256": "dbf8468544839d13ce7f4040499963518662c67677b3bc2589a368367577dfdd"
+   "bytes": 8022,
+   "sha256": "5ae96817cf0a5f9ebc96ec7a0879bd67a87b965badc7f4bdc0e484b54866117b"
   },
   {
    "path": "01_НАЧНИ_ОТСЮДА/ФАКТЫ.json",
    "bytes": 27119,
-   "sha256": "106d64daaa69f62064d99aca2c7737e104d2d522cb31d4a30e6360dec143b89a"
+   "sha256": "d1637d63e6148e1fdbd7acda6f23ae0b923bb0192dcf896a6715a63bd4a08adb"
   },
   {
    "path": "02_документы_проекта/AUDIO_чеклист.md",
@@ -345,8 +339,8 @@
   },
   {
    "path": "02_документы_проекта/ЛИНИЯ_B2B_три_продукта_02-11-2026.md",
-   "bytes": 12683,
-   "sha256": "f4f67370c1d3a1737fadd863f13d9670bc16983635ea299c22d293e8175a9722"
+   "bytes": 12726,
+   "sha256": "2e973d130bff6b6906c8f11f1025ab77c2ab65fdbc007e5b335201d22b74cb05"
   },
   {
    "path": "02_документы_проекта/МЕТОДЫ_СТРАТЕГИИ.md",
@@ -462,6 +456,11 @@
    "path": "02_документы_проекта/СЛУЖЕБНОЕ_заблокированные_скрипты.md",
    "bytes": 23344,
    "sha256": "b8d0a1d59f30376cbb3b29dab7eac1e16593ce4725662dc570536bb0ddb2765e"
+  },
+  {
+   "path": "02_документы_проекта/СТРАТЕГИЯ_проверка_B2B_и_розницы.md",
+   "bytes": 14157,
+   "sha256": "057558b8eae4261d9cfbc17e30338ac241ef9672880c398f8fedd3f0023e276c"
   },
   {
    "path": "02_документы_проекта/ТЕХНОЛОГИ_подборка_Avito.md",
@@ -4295,19 +4294,19 @@
   },
   {
    "date": "2026-11-30",
-   "generated_at_utc": "2026-11-30T17:04:52+00:00",
-   "base_commit": "fa3b579c9c2e8587855ef4b09352aad8b6700934",
-   "files": 754,
+   "generated_at_utc": "2026-11-30T17:12:45+00:00",
+   "base_commit": "ffb15c08480c6cda2c29363b3dbabfa21bb6fc1e",
+   "files": 753,
    "counts": {
-    "files": 754,
-    "previous_baseline_files": 775,
+    "files": 753,
+    "previous_baseline_files": 754,
     "added_since_previous_baseline": 0,
     "renamed": 13,
     "deleted": 0,
-    "removed_with_author_approval": 21,
-    "removed_with_author_approval_всего": 22
+    "removed_with_author_approval": 1,
+    "removed_with_author_approval_всего": 23
    },
-   "note": "Baseline 2026-11-30 перестал сопровождаться: снимок сайта и документы архива актуализированы. Его содержимое сохранено в истории Git (01_НАЧНИ_ОТСЮДА/КОНТРОЛЬ_СОХРАННОСТИ.json на коммите fa3b579)."
+   "note": "Baseline 2026-11-30 перестал сопровождаться: снимок сайта и документы архива актуализированы. Его содержимое сохранено в истории Git (01_НАЧНИ_ОТСЮДА/КОНТРОЛЬ_СОХРАННОСТИ.json на коммите ffb15c0)."
   }
  ],
  "validation": {
