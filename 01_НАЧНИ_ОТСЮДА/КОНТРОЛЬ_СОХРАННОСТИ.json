@@ -1,14 +1,14 @@
 {
  "schema_version": 2,
  "date": "2026-11-30",
- "generated_at_utc": "2026-11-30T17:16:55+00:00",
- "base_commit": "efffd71d571bda601947e8b661d1bdb3314f4df8",
+ "generated_at_utc": "2026-11-30T17:28:39+00:00",
+ "base_commit": "2a12912bf6445e3802bb1a3dd8bc789b6c3abaae",
  "repository": "https://github.com/ooppanki2021-hash/dubina-arhiv",
- "purpose": "Инвентарь архива и описание согласованной актуализации без удаления. Обычный коммит с сохранением родителя; видимость репозитория не меняется. Исправить ошибочно приписанное условие и сравнить каналы геля",
+ "purpose": "Инвентарь архива и описание согласованной актуализации без удаления. Обычный коммит с сохранением родителя; видимость репозитория не меняется. Убрать ещё одно ошибочно приписанное условие масштабирования",
  "counts": {
   "files": 754,
-  "previous_baseline_files": 753,
-  "added_since_previous_baseline": 1,
+  "previous_baseline_files": 754,
+  "added_since_previous_baseline": 0,
   "renamed": 13,
   "deleted": 0,
   "removed_with_author_approval": 0,
@@ -174,8 +174,8 @@
   },
   {
    "path": "01_НАЧНИ_ОТСЮДА/КОНТРОЛЬ_СОХРАННОСТИ.json",
-   "bytes": 179228,
-   "sha256": "8133b5267d4be7265c33e5c406b802d95e355ed4b76aff9628c1ccb6d51d2905"
+   "bytes": 179227,
+   "sha256": "e1a218eb9bb0a68d66c5bb1536792733892cd6ddfde615a2615203ee9834f7f3"
   },
   {
    "path": "01_НАЧНИ_ОТСЮДА/НАПОМИНАНИЯ_автору.md",
@@ -189,8 +189,8 @@
   },
   {
    "path": "01_НАЧНИ_ОТСЮДА/ПРОЧТИ_ПЕРВЫМ.md",
-   "bytes": 44384,
-   "sha256": "a6d51062cd3b77ee52e1eb15c6e878ab090c984a8feaca82889f7666c090ab38"
+   "bytes": 44385,
+   "sha256": "00818693e7f81e9a529bf6ee84e5e0ac43ff4c494a7b9357b100f6b8e2488012"
   },
   {
    "path": "01_НАЧНИ_ОТСЮДА/РОЛЬ_АССИСТЕНТА_И_АКТУАЛЬНЫЙ_КУРС.md",
@@ -284,8 +284,8 @@
   },
   {
    "path": "02_документы_проекта/ГЕЛЬ_три_направления_для_согласования.md",
-   "bytes": 10216,
-   "sha256": "fc9bba015dbc0cdb0b62c510b6b05ded67f27538c3c7f4e57add8b389640e6ad"
+   "bytes": 10342,
+   "sha256": "db39f6321a8bbe2ca8723f8780d0b46a18dc88d2b75346a692c1a26ffbe45125"
   },
   {
    "path": "02_документы_проекта/ГРАНТЫ_оценка.md",
@@ -4294,19 +4294,19 @@
   },
   {
    "date": "2026-11-30",
-   "generated_at_utc": "2026-11-30T17:12:45+00:00",
-   "base_commit": "ffb15c08480c6cda2c29363b3dbabfa21bb6fc1e",
-   "files": 753,
+   "generated_at_utc": "2026-11-30T17:16:55+00:00",
+   "base_commit": "efffd71d571bda601947e8b661d1bdb3314f4df8",
+   "files": 754,
    "counts": {
-    "files": 753,
-    "previous_baseline_files": 754,
-    "added_since_previous_baseline": 0,
+    "files": 754,
+    "previous_baseline_files": 753,
+    "added_since_previous_baseline": 1,
     "renamed": 13,
     "deleted": 0,
-    "removed_with_author_approval": 1,
+    "removed_with_author_approval": 0,
     "removed_with_author_approval_всего": 23
    },
-   "note": "Baseline 2026-11-30 перестал сопровождаться: снимок сайта и документы архива актуализированы. Его содержимое сохранено в истории Git (01_НАЧНИ_ОТСЮДА/КОНТРОЛЬ_СОХРАННОСТИ.json на коммите ffb15c0)."
+   "note": "Baseline 2026-11-30 перестал сопровождаться: снимок сайта и документы архива актуализированы. Его содержимое сохранено в истории Git (01_НАЧНИ_ОТСЮДА/КОНТРОЛЬ_СОХРАННОСТИ.json на коммите efffd71)."
   }
  ],
  "validation": {
